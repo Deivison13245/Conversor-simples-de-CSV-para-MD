@@ -57,5 +57,3 @@ No momento, o único arquivo presente no projeto é o `convert_csv_to_md.py`, qu
 - Criar uma interface gráfica ou web.
 - Adicionar suporte a outros formatos de entrada/saída.
 - Documentação adicional ou exemplos de uso.
-
-Se precisar de mais funcionalidades ou arquivos, posso ajudar a criar!
